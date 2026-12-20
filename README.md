@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Saif 👋
 
-<!--
-**saifmkhan-collab/saifmkhan-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Executive, Commercial & QC at [Sakura Impex Pvt. Ltd.](https://www.sakuraimpex.com.bd)** · Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+I work on the commercial and quality side of an auto-parts and bearings import and distribution business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 📑 **Import documentation** – PI / LC / packing list verification, CBM and landed-cost checks
+- 🔍 **Quality control** – order and specification verification, field testing, QC reports, supplier corrective actions
+- 📊 **Market intelligence** – price and quotation comparisons in Excel
+- 🎨 **Packaging and product design** – box, label and poly-bag artwork, print-ready files
+- 🛠️ **SOPs and process documentation**
+
+## Topics I follow
+
+Bearings · EV / easy-bike components · Quality management · Trade finance and import compliance · Packaging design · Excel and data automation
+
+## Contact
+
+🌐 [www.sakuraimpex.com.bd](https://www.sakuraimpex.com.bd)
